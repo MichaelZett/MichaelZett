@@ -19,7 +19,6 @@ Hafenlogistik · Banking/PSD2 · Inkasso/Forderungsmanagement · MES · Health �
 
 - [**zettsystems-recipes**](https://github.com/MichaelZett/zettsystems-recipes) — Custom OpenRewrite Recipe + Maven/Gradle Demo-Konsumenten
 - [**starfare**](https://github.com/MichaelZett/starfare) — Remake of C-64 SectorForces with Vaadin, Spring Boot and modern Java
-- [**patterns**](https://github.com/MichaelZett/patterns) — Java Design Patterns (Trainer-Schulungsmaterial)
 - [**qrcode-creator**](https://github.com/MichaelZett/qrcode-creator) — QR-Code-Generator
 - [**heroes3cosim**](https://github.com/MichaelZett/heroes3cosim) — Hobby: Heroes-3-Combat-Simulator
 
